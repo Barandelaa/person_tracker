@@ -1,0 +1,19 @@
+# Requisitos para el Sistema de Conteo de Personas
+
+# Básico (HOG/Haar detector)
+opencv-python>=4.8.0
+numpy>=1.24.0
+
+# Recomendado: YOLO v8 para mejor detección
+ultralytics>=8.0.0
+
+# Recomendado: Hungarian algorithm para mejor matching (evita ID swaps)
+scipy>=1.10.0
+
+# Opcional: Para mejor rendimiento
+# opencv-contrib-python>=4.8.0
+
+# Opcional: Para análisis avanzado
+# matplotlib>=3.7.0
+# pandas>=2.0.0
+# scikit-learn>=1.3.0
